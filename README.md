@@ -1,5 +1,3 @@
-**Plainclothes Ministries | Mission Discovery**
-
 **We're glad you're here.**
 
 Whether we met at church, in the community, at a local event or someone shared our ministry with you, you're in the right place.
