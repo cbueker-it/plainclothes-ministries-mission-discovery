@@ -1,10 +1,15 @@
-<p align="center">
-  <strong>Plainclothes Ministries | Mission Discovery</strong>
-</p>
+<div align="center">
 
+**We're glad you're here.**
+
+Whether we met at church, in the community, at a local event or someone shared our ministry with you, you're in the right place.
+
+Discover who we are, what God has called us to do and how you can participate in our mission.
+
+</div>
 
 <p align="center">
-  <img src="images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="350">
+  <img src="images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="250">
 </p>
 
 <div align="center">
@@ -31,113 +36,54 @@ Sharing the Gospel. Planting seeds. Serving the vulnerable.
 
 Local Missionaries | Christian Evangelists
 
-Milford and Clermont County, Ohio
+Clermont County, Ohio
 
 </div>
 
----
+**Who We Are**
 
-**Table of Contents**
+We're followers of Jesus Christ living in Milford, Ohio. God has called us to dedicate more of our time to sharing the Gospel, praying with people and serving the vulnerable.
 
-- [Introducing Plainclothes Ministries](#introduction)
-- [Our Mission](#mission)
-- [Three Ways to Support Our Mission](#support)
-- [Discover More](#resources)
-- [Connect With Us](#connect)
+Through Plainclothes Ministries, we take the Gospel beyond the walls of the church. We seek to complement the work of local churches, build meaningful relationships and create opportunities for ongoing discipleship.
 
 ---
 
-<a name="introduction"></a>
+**Three Ways You Can Support Our Mission**
 
-**Introducing Plainclothes Ministries**
+You can help advance our mission in three meaningful ways. Two of them cost nothing.
 
-We're Christopher and Ashley Bueker, followers of Jesus Christ living in Milford, Ohio. God has placed it on our hearts to dedicate more of our time to local evangelism, prayer and serving the vulnerable.
+- **Pray:** Pray that God will guide our steps, prepare hearts and provide opportunities to share the Gospel.
+- **Share:** Take 30 seconds to share our ministry with others. We've created ready-to-share social media graphics, captions and printable materials to make it easy. [Explore our Sharing Resources.](https://github.com/cbueker-it/plainclothes-ministries-sharing-resources)
+- **Give:** If you feel the Lord leading you to contribute financially, please prayerfully consider providing one-time or recurring monthly support.
 
-We recognize that this is not our ministry alone. It is the ministry of Jesus Christ through us. We seek to complement the work of local churches through interdenominational collaboration, relational outreach and practical compassion.
+**[Support Our Mission on GiveSendGo](https://www.givesendgo.com/plainclothes-ministries)**
 
-Our mission field is right here in our local community.
+Click the red Give button to make a one-time contribution or select Give Monthly to establish recurring support.
 
----
-
-<a name="mission"></a>
-
-**Our Mission**
-
-God has commissioned us to share the Gospel beyond the walls of the church.
-
-Our ministry objectives are to:
-
-- Share the Gospel through local, in-person evangelism.
-- Pray with people, offer encouragement and develop meaningful relationships.
-- Freely offer bottled water and quality beef sticks.
-- Distribute Bibles, Christian literature and Scripture-inspired artwork.
-- Create biblically grounded educational resources and digital evangelism content.
-
-We plant seeds. God brings the spiritual increase.
+We are committed to responsible stewardship, financial transparency and quarterly public reporting. Financial contributions are not tax-deductible.
 
 ---
 
-<a name="support"></a>
+**What Would You Like to Discover?**
 
-**Three Ways to Support Our Mission**
-
-If our mission resonates with you, we encourage you to prayerfully consider how the Lord may be leading you to participate.
-
-**1. Pray**
-
-Please pray that God will guide our steps, provide opportunities to share the Gospel and prepare the hearts of those we encounter.
-
-**2. Share**
-
-Sharing our mission costs nothing and takes only moments of your time.
-
-We've created printable resources, social media graphics and ready-to-share messaging to make it easy for others to spread awareness of our local evangelism efforts.
-
-- [Share our GiveSendGo campaign](https://www.givesendgo.com/plainclothes-ministries)
-- [Explore our Sharing Resources](https://github.com/cbueker-it/plainclothes-ministries-sharing-resources)
-
-**3. Give**
-
-If you feel the Lord leading you to contribute financially, please prayerfully consider making a one-time or recurring monthly contribution.
-
-Monthly contributions help us responsibly plan and sustain our ongoing evangelism efforts.
-
-We are committed to financial accountability, responsible stewardship and quarterly public reporting.
-
-**[Support Plainclothes Ministries on GiveSendGo](https://www.givesendgo.com/plainclothes-ministries)**
-
-Select the red Give button to make a one-time contribution or establish recurring monthly support.
-
-Financial contributions are not tax-deductible.
+- Want to learn more about our calling, identity and objectives? [Explore our Vision & Mission.](https://github.com/cbueker-it/plainclothes-ministries-vision-mission)
+- Interested in how we conduct outreach and minister to people? [Explore our Outreach Methodology.](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
+- Want to understand our biblical and theological foundations? [Explore our Foundations of Biblical Theology.](https://github.com/cbueker-it/foundations-of-biblical-theology)
+- Want to help spread the word online or in your community? [Explore our Sharing Resources.](https://github.com/cbueker-it/plainclothes-ministries-sharing-resources)
+- Interested in financially supporting our mission or following our ministry updates? [Visit our GiveSendGo page.](https://www.givesendgo.com/plainclothes-ministries)
 
 ---
-
-<a name="resources"></a>
-
-**Discover More**
-
-Explore our supporting resources to learn more about our calling, biblical understanding, outreach practices and opportunities to participate.
-
-- [Plainclothes Ministries — Vision & Mission](https://github.com/cbueker-it/plainclothes-ministries-vision-mission): Our identity, calling, vision and ministry objectives.
-- [Plainclothes Ministries — Outreach Methodology](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology): Our evangelism practices, relational outreach and financial stewardship.
-- [Foundations of Biblical Theology](https://github.com/cbueker-it/foundations-of-biblical-theology): Biblical understanding, Christian doctrine and practical application of Scripture.
-- [Plainclothes Ministries — Sharing Resources](https://github.com/cbueker-it/plainclothes-ministries-sharing-resources): Downloadable flyers, connection cards and social media sharing materials.
-- [GiveSendGo](https://www.givesendgo.com/plainclothes-ministries): Financial support, ministry updates and quarterly reporting.
-
----
-
-<a name="connect"></a>
 
 **Connect With Us**
 
-We welcome opportunities for Christian fellowship, pastoral guidance, church partnerships, speaking opportunities and collaboration in advancing the Kingdom of God.
+We welcome opportunities for Christian fellowship, pastoral guidance, church partnerships, speaking engagements and kingdom-building collaboration.
 
 - [YouTube — Living for Christ with CB](https://www.youtube.com/@livingforchristwithcb)
 - [X — ChristTechGuy](https://x.com/christtechguy)
 - [Instagram — Redeemed Visual Arts](https://www.instagram.com/redeemed.visual.arts/)
 - [LinkedIn — Christopher Bueker](https://www.linkedin.com/in/christopherbueker)
 
-For ministry inquiries, please contact us through a direct message on X, Instagram or LinkedIn.
+For ministry inquiries, feel free to contact us through a direct message on X, Instagram or LinkedIn.
 
 ---
 
