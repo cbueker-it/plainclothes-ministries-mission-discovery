@@ -1,8 +1,6 @@
 <p align="center">
-**Plainclothes Ministries | Mission Discovery**
+  <strong>Plainclothes Ministries | Mission Discovery</strong>
 </p>
-
-<div align="center">
 
 
 <p align="center">
