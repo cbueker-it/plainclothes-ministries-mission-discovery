@@ -50,7 +50,7 @@ We believe there are fellow believers who have both the desire and the financial
 **How to Financially Support Plainclothes Ministries**
 
 - [Visit our GiveSendGo campaign.](https://www.givesendgo.com/plainclothes-ministries)
-- Once on our GiveSendGo page, click the red **Give** button.
+- Once on our GiveSendGo page, click or tap the red **Give** button.
 - Select **Give Once** to make a one-time contribution or **Give Monthly** to establish recurring financial support.
 - Enter your desired contribution amount and follow the remaining instructions to complete your contribution.
 
