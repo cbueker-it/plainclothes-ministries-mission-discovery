@@ -1,36 +1,18 @@
+**Plainclothes Ministries | Mission Discovery**
+
 **We're glad you're here.**
 
 Whether we met at church, in the community, at a local event or someone shared our ministry with you, you're in the right place.
 
 Discover who we are, what God has called us to do and how you can participate in our mission.
 
-<img src="images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="250">
-
-**Ordinary people serving an extraordinary God.**
-
-Commissioned by Jesus Christ. Empowered by the Holy Spirit. Grounded in Scripture.
-
-Sharing the Gospel. Planting seeds. Serving the vulnerable.
-
-*Glorifying God. Right in your backyard.*
-
 ---
-
-<img src="images/Christopher_and_Ashley_Bueker.png" alt="Christopher and Ashley Bueker" width="500">
-
-**Christopher & Ashley Bueker**
-
-Local Missionaries | Christian Evangelists
-
-Milford and Clermont County, Ohio
 
 **Who We Are**
 
-We're followers of Jesus Christ living in Milford, Ohio. God has called us to dedicate more of our time to sharing the Gospel, praying with people and serving the vulnerable.
+We're Christopher and Ashley Bueker, followers of Jesus Christ living in Milford, Ohio. God has called us to dedicate more of our time to sharing the Gospel, praying with people and serving the vulnerable.
 
 Through Plainclothes Ministries, we take the Gospel beyond the walls of the church. We are interdenominational and partnership-oriented, seeking to complement the work of local churches, build meaningful relationships and create opportunities for ongoing discipleship.
-
----
 
 **Our Mission**
 
@@ -73,11 +55,16 @@ We believe there are fellow believers who have both the desire and the financial
 - Once on our GiveSendGo page, click the red **Give** button.
 - Select **Give Once** to make a one-time contribution or **Give Monthly** to establish recurring financial support.
 - Enter your desired contribution amount and follow the remaining instructions to complete your contribution.
-- Please and thank you!
 
-While we appreciate every contribution, recurring monthly support is particularly valuable in helping us plan responsibly and sustain our ongoing evangelism efforts.
+Please and thank you.
 
-If you feel the Lord leading you to give abundantly, we encourage you to prayerfully consider His leading.
+**Financial Accountability and Transparency**
+
+We are committed to responsible financial stewardship, accountability and transparency. We will publish quarterly financial reports and ministry updates documenting contributions received, how funds are utilized and the outreach activities they help sustain.
+
+To learn more about our financial transparency and reporting methodology:
+
+- [Explore our Outreach Methodology.](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
 
 All financial contributions are appreciated and are not tax-deductible.
 
@@ -106,13 +93,46 @@ All financial contributions are appreciated and are not tax-deductible.
 
 We welcome opportunities for Christian fellowship, pastoral guidance, church partnerships, speaking engagements and collaboration in advancing the Kingdom of God.
 
-For ministry inquiries, feel free to contact us through a direct message on X, Instagram or LinkedIn. Ask me for my personal email address on any of those platforms. 
+For ministry inquiries, feel free to contact us through a direct message on X, Instagram or LinkedIn. You may also request my personal email address through any of those platforms.
 
 **Additional Contact Options**
 
 - [Contact form on SunPathIT.com](https://www.sunpathit.com/contact/)
 - If you prefer to communicate by phone or text, visit [SunPathIT.com](https://www.sunpathit.com/) and click the designated button at the bottom of the website to reveal my cell phone number.
-- To reduce spam, I do not publicly display my personal or professional email addresses.
+
+To reduce spam, I do not publicly display my personal or professional email addresses.
+
+---
+
+<p align="center">
+  <img src="images/Christopher_and_Ashley_Bueker.png" alt="Christopher and Ashley Bueker" width="500">
+</p>
+
+<div align="center">
+
+**Christopher & Ashley Bueker**
+
+Local Missionaries | Christian Evangelists
+
+Milford and Clermont County, Ohio
+
+</div>
+
+<p align="center">
+  <img src="images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="250">
+</p>
+
+<div align="center">
+
+**Ordinary people serving an extraordinary God.**
+
+Commissioned by Jesus Christ. Empowered by the Holy Spirit. Grounded in Scripture.
+
+Sharing the Gospel. Planting seeds. Serving the vulnerable.
+
+*Glorifying God. Right in your backyard.*
+
+</div>
 
 ---
 
@@ -134,12 +154,10 @@ For ministry inquiries, feel free to contact us through a direct message on X, I
 
 ---
 
+<div align="center">
+
 *I planted. Apollos watered. But God gave the increase.* — 1 Corinthians 3:6
 
 **All the glory to God.**
 
-Christopher & Ashley Bueker
-
-Plainclothes Ministries
-
-Milford and Clermont County, Ohio
+</div>
