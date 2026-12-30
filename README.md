@@ -2,7 +2,7 @@
 
 Whether we met at church, in the community, at a local event or someone shared our ministry with you, you're in the right place.
 
-Discover who we are, what God has called us to do and how you can participate in our mission.
+Discover who we are, what God has called us to do and how you can participate in the mission that we have been given.
 
 ---
 
