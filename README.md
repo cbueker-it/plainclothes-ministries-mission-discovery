@@ -69,7 +69,11 @@ Recurring monthly support is particularly valuable in helping us plan responsibl
 
 Click the red Give button to make a one-time contribution or select Give Monthly to establish recurring financial support.
 
-We are committed to responsible financial stewardship, accountability and quarterly public reporting.
+We are committed to responsible financial stewardship, accountability and transparency. We will publish quarterly financial reports and ministry updates documenting contributions received, how funds are utilized and the outreach activities they help sustain.
+
+To learn more about our commitment to financial transparency and our reporting methodology:
+
+- [Explore our Outreach Methodology — Financial Transparency and Accountability.](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
 
 Financial contributions are not tax-deductible.
 
@@ -80,7 +84,7 @@ Financial contributions are not tax-deductible.
 - Want to learn more about our identity, calling and ministry objectives?
   - [Explore our Vision & Mission.](https://github.com/cbueker-it/plainclothes-ministries-vision-mission)
 
-- Interested in how we conduct evangelism, minister to people and steward financial resources?
+- Interested in how we conduct evangelism, minister to people, maintain financial accountability and steward the resources entrusted to us?
   - [Explore our Outreach Methodology.](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
 
 - Want to learn more about our biblical understanding and theological foundations?
