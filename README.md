@@ -1,4 +1,8 @@
-**Plainclothes Ministries | Mission Discovery**
+<p align="center">
+**Plainclothes Ministries | Mission Discovery** </p>
+
+<div align="center">
+
 
 <p align="center">
   <img src="images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="350">
@@ -28,7 +32,7 @@ Sharing the Gospel. Planting seeds. Serving the vulnerable.
 
 Local Missionaries | Christian Evangelists
 
-Clermont County, Ohio
+Milford and Clermont County, Ohio
 
 </div>
 
