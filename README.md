@@ -67,17 +67,19 @@ While we are grateful for every one-time contribution, recurring monthly support
 
 We believe there are fellow believers who have both the desire and the financial means to support local missionary work. Whether you feel led to contribute a small amount each month, make a one-time contribution or give abundantly, we encourage you to prayerfully consider how the Lord may be leading you.
 
-**[Financially Support Plainclothes Ministries on GiveSendGo](https://www.givesendgo.com/plainclothes-ministries)**
+**How to Financially Support Plainclothes Ministries**
 
-Click the red Give button to make a one-time contribution or select Give Monthly to establish recurring financial support.
+- [Visit our GiveSendGo campaign.](https://www.givesendgo.com/plainclothes-ministries)
+- Once on our GiveSendGo page, click the red **Give** button.
+- Select **Give Once** to make a one-time contribution or **Give Monthly** to establish recurring financial support.
+- Enter your desired contribution amount and follow the remaining instructions to complete your contribution.
+- Please and thank you!
 
-We are committed to responsible financial stewardship, accountability and transparency. We will publish quarterly financial reports and ministry updates documenting contributions received, how funds are utilized and the outreach activities they help sustain.
+While we appreciate every contribution, recurring monthly support is particularly valuable in helping us plan responsibly and sustain our ongoing evangelism efforts.
 
-To learn more about our commitment to financial transparency and our reporting methodology:
+If you feel the Lord leading you to give abundantly, we encourage you to prayerfully consider His leading.
 
-- [Explore our Outreach Methodology.](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
-
-Financial contributions are not tax-deductible.
+All financial contributions are appreciated and are not tax-deductible.
 
 ---
 
